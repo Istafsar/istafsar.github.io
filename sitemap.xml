@@ -2,73 +2,73 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://istafsar.com</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://istafsar.com/home</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://istafsar.com/articles</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://istafsar.com/community</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://istafsar.com/duas</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://istafsar.com/qibla</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://istafsar.com/quran</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://istafsar.com/times</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://istafsar.com/search</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://istafsar.com/privacy</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://istafsar.com/auth/login</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://istafsar.com/auth/register</loc>
-    <lastmod>2026-10-04T02:16:13.911Z</lastmod>
+    <lastmod>2026-12-09T08:02:14.064Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -103,6 +103,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://istafsar.com/article/8bc26981-ff20-4d05-93a7-3e4246ccc48d</loc>
+    <lastmod>2026-11-30T06:36:27.464Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://istafsar.com/article/219366b5-9e95-47aa-95ed-7b703f614d0b</loc>
     <lastmod>2026-07-18T09:55:19.173Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -123,6 +129,12 @@
   <url>
     <loc>https://istafsar.com/article/1fd791d4-197d-477d-91e3-80a6ed3857e9</loc>
     <lastmod>2026-07-18T09:55:19.173Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/article/99435000-e57a-417f-a10d-23ad585e136e</loc>
+    <lastmod>2026-11-11T18:06:16.633Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -199,6 +211,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://istafsar.com/article/49625a47-5aea-4eb9-9a44-97c96b57c66c</loc>
+    <lastmod>2026-11-15T03:14:45.225Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://istafsar.com/article/985a6c84-4150-486c-8a29-a5d9befd7759</loc>
     <lastmod>2026-09-17T16:55:24.823Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -219,6 +237,36 @@
   <url>
     <loc>https://istafsar.com/article/57f9a748-7b24-4986-b63d-4b93833cf156</loc>
     <lastmod>2026-09-22T06:07:51.220Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/article/ee04582f-b9d7-41af-b6b7-b12ff2828b05</loc>
+    <lastmod>2026-11-11T18:04:57.943Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/article/0f25c260-9680-4e31-ae98-73cf6178fcb3</loc>
+    <lastmod>2026-11-15T03:17:01.800Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/article/ae24d697-d849-4696-b795-76544e8c83e3</loc>
+    <lastmod>2026-11-30T06:35:39.585Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/article/e2ba4517-9f1d-45fe-8a95-b72a5295d2a0</loc>
+    <lastmod>2026-11-30T06:36:56.152Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/article/ff8e7f02-a39c-45cc-a599-99972ae12eb1</loc>
+    <lastmod>2026-12-09T07:19:04.058Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -249,6 +297,24 @@
   <url>
     <loc>https://istafsar.com/question/92cf5f79-3b82-4634-b850-1466cdf999b7</loc>
     <lastmod>2026-05-11T17:36:11.375Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/question/eb5a1483-67d9-4d21-a9f7-32f07d1700c8</loc>
+    <lastmod>2026-10-07T00:58:01.719Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/question/615ea1f8-9b57-4c09-a185-cc0618258a6b</loc>
+    <lastmod>2026-12-05T13:03:19.944Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://istafsar.com/question/fa653c59-3326-4a8b-93b3-285b731d9379</loc>
+    <lastmod>2026-12-06T18:06:16.283Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
